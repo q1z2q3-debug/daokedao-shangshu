@@ -201,3 +201,9 @@
 ## v1.0.0 · 计划（未发）
 
 - 全本刊行：五十八篇齐备后升版，六处同号，届时附录七件、58 篇站点全量生成。
+
+## v0.3.9 — 2026-11-29　图标自绘
+
+- 图标改为确定性自绘（米纸底、墨「书」、朱底线，与诗经包同一形制），不再使用带「AI 生成」水印的位图；`scripts/make_apk_icon.py` 入库可重跑。
+- 出包改走本地 aapt2/d8/apksigner 手工链（`dist/apk-shangshu/build_apk.sh` + `apk-config.json`），不再依赖 gradle 联网。
+- 安装包 `daokedao-shangshu-v0.3.9.apk`，0.5 MB，签名 runze-release。
