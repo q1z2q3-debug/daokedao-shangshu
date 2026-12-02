@@ -51,6 +51,12 @@ python3 scripts/check_book.py           # 全书自检
 
 站点 Pages 走 `main:/docs`。
 
+### 资产／构建规程
+
+- 安装包只走 GitHub Release：仓内（`docs/dl/`、`dist/`、`apk/versions/` 等）不入库 `.apk`，页面下载直链一律指向该库 Release 资产；旧包见 Releases 归档。
+- 图片一律 WebP：站点与阅读版插图使用 `.webp`，不向仓内提交 jpg/png 大图。
+- 单文件 HTML 与 APK 内不得内嵌 base64 大图：大图走外链或资产文件，单文件包内只内嵌 SVG 与必要小图。
+
 ## 五件套
 
 `README.md`／`CHANGELOG.md`／`VERSION`／`CITATION.cff`／`LICENSE`，版本号与母本 front matter、各篇 front matter、附录 front matter、站点页脚六处同号。

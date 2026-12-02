@@ -18,3 +18,9 @@ dist/apk-shangshu-web/.gradle/
 dist/apk-shangshu-web/local.properties
 dist/*.apk
 *.idsig
+
+# P1 止血：安装包与备份不入库
+apk/versions/*.apk
+docs/dl/*.apk
+*.tar
+backups/
